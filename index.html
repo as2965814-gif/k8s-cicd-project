@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURELIA | Luxury Tech &amp; Lifestyle Store</title>
+    <meta name="description" content="Shop curated luxury timepieces, audiophile headphones, iconic rangefinder cameras, and handcrafted essentials.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">AUR<span>ELIA</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#collection">Shop</a>
+            <a href="#about">Craft</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-button" id="openCartBtn" aria-label="Open shopping cart">
+                <span>Cart</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                &#9776;
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow">CURATED FOR THE DISCERNING</p>
+
+                <h1>ELEVATE<br><span>EVERY DETAIL.</span></h1>
+
+                <p class="hero-description">
+                    Precision horology, reference-grade audio, iconic optics, and
+                    handcrafted everyday carry &mdash; engineered to outlast trends.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#collection" class="primary-button">
+                        Shop Collection <span>&#8599;</span>
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Our Philosophy
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>12</strong>
+                        <span>Curated Pieces</span>
+                    </div>
+                    <div>
+                        <strong>4</strong>
+                        <span>Signature Categories</span>
+                    </div>
+                    <div>
+                        <strong>24H</strong>
+                        <span>Insured Express Dispatch</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-label">
+                <span class="gold-dot"></span>
+                <span>KUBERNETES CI/CD EDITION &bull; LIVE STOREFRONT</span>
+            </div>
+        </section>
+
+        <section class="collection section-padding" id="collection">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">SIGNATURE CATALOGUE</p>
+                    <h2>THE <span>COLLECTION.</span></h2>
+                    <p class="section-description">
+                        Filter by category, search by brand or feature, and add items directly to your bag.
+                    </p>
+                </div>
+
+                <div class="controls-right">
+                    <div class="search-box">
+                        <span>&#8981;</span>
+                        <input type="text" id="searchInput" placeholder="Search watches, Leica, audio..." aria-label="Search products">
+                    </div>
+
+                    <select id="sortSelect" class="sort-select" aria-label="Sort products">
+                        <option value="featured">Sort: Featured</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-buttons" role="group" aria-label="Filter products by category">
+                <button class="filter-btn active" data-category="all">All Pieces (12)</button>
+                <button class="filter-btn" data-category="watches">Timepieces</button>
+                <button class="filter-btn" data-category="audio">Audio</button>
+                <button class="filter-btn" data-category="cameras">Cameras</button>
+                <button class="filter-btn" data-category="essentials">Tech &amp; Carry</button>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <!-- TIMEPIECES -->
+                <article class="product-card" data-id="omega-seamaster" data-category="watches" data-name="Seamaster 300M Chrono" data-brand="OMEGA" data-price="5450" data-search="omega seamaster watch chronograph diver automatic swiss">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Omega_Seamaster_chronograph_watch_(300_meters_water_resist).jpg?width=900" alt="Omega Seamaster 300M Chronograph watch" loading="lazy">
+                        <span class="product-tag">SWISS DIVER</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">OMEGA</p>
+                        <h3>Seamaster 300M Chrono</h3>
+                        <p class="product-description">Co-axial automatic diver chronograph engineered for 300m water resistance and crisp legibility.</p>
+                        <div class="product-specs">
+                            <span>300m WR</span>
+                            <span>Automatic</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$5,450</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Omega Seamaster 300M Chrono details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="omega-seamaster">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="tissot-heritage" data-category="watches" data-name="Heritage Chronograph" data-brand="TISSOT" data-price="1290" data-search="tissot heritage chronograph watch swiss leather steel">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tissot_chronograph_watch_on_white_background.jpg?width=900" alt="Tissot Heritage Chronograph watch" loading="lazy">
+                        <span class="product-tag">CHRONOGRAPH</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">TISSOT</p>
+                        <h3>Heritage Chronograph</h3>
+                        <p class="product-description">Clean symmetrical subdials housed in brushed stainless steel with sapphire crystal clarity.</p>
+                        <div class="product-specs">
+                            <span>Sapphire Glass</span>
+                            <span>42mm Case</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$1,290</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Tissot Heritage Chronograph details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="tissot-heritage">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="seiko-obsidian" data-category="watches" data-name="Obsidian Quartz 7T92" data-brand="SEIKO" data-price="640" data-search="seiko obsidian black watch chronograph quartz japan">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Black_Seiko_watch_close-up.jpg?width=900" alt="Seiko Obsidian Black Chronograph watch" loading="lazy">
+                        <span class="product-tag">STEALTH DIAL</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">SEIKO</p>
+                        <h3>Obsidian Quartz 7T92</h3>
+                        <p class="product-description">High-contrast matte black chronograph dial with 1/20-second precision timing subdials.</p>
+                        <div class="product-specs">
+                            <span>1/20s Chrono</span>
+                            <span>100m WR</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$640</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Seiko Obsidian Quartz 7T92 details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="seiko-obsidian">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="poljot-buran" data-category="watches" data-name="Buran Cal. 3133 Vintage" data-brand="POLJOT" data-price="980" data-search="poljot buran vintage mechanical chronograph watch collector">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Poljot_Buran_chronograph_watch_from_about_1990_(cropped).jpg?width=900" alt="Poljot Buran Vintage Chronograph watch" loading="lazy">
+                        <span class="product-tag">COLLECTOR</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">POLJOT</p>
+                        <h3>Buran Cal. 3133 Vintage</h3>
+                        <p class="product-description">Collector-grade mechanical hand-wound aviation chronograph powered by the famed 3133 caliber.</p>
+                        <div class="product-specs">
+                            <span>Hand-Wound</span>
+                            <span>23 Jewels</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$980</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Poljot Buran Vintage details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="poljot-buran">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- AUDIO -->
+                <article class="product-card" data-id="ath-adx5000" data-category="audio" data-name="ATH-ADX5000 Flagship" data-brand="AUDIO-TECHNICA" data-price="1990" data-search="audio technica adx5000 headphones hifi open back audiophile">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Audio_Technica_ATH-ADX5000_luxury_hifi_headphones_(37706812186).jpg?width=900" alt="Audio-Technica ATH-ADX5000 open-back headphones" loading="lazy">
+                        <span class="product-tag">AUDIOPHILE</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">AUDIO-TECHNICA</p>
+                        <h3>ATH-ADX5000 Flagship</h3>
+                        <p class="product-description">Hand-assembled Japanese open-air reference headphones with honeycomb aluminum housings.</p>
+                        <div class="product-specs">
+                            <span>58mm Driver</span>
+                            <span>420 Ohms</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$1,990</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View ATH-ADX5000 details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="ath-adx5000">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="sennheiser-hd800" data-category="audio" data-name="HD 800 Reference" data-brand="SENNHEISER" data-price="1695" data-search="sennheiser hd800 headphones audio studio reference german">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sennheiser_HD800_(2010-03-07_19.29.01_by_Chun_Yip_So).jpg?width=900" alt="Sennheiser HD 800 reference headphones" loading="lazy">
+                        <span class="product-tag">STUDIO MASTER</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">SENNHEISER</p>
+                        <h3>HD 800 Reference</h3>
+                        <p class="product-description">Expansive acoustic soundstage crafted in Germany with a precision ring radiator transducer.</p>
+                        <div class="product-specs">
+                            <span>Open-Back</span>
+                            <span>300 Ohms</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$1,695</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Sennheiser HD 800 details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="sennheiser-hd800">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="ath-a500" data-category="audio" data-name="ATH-A500 Art Monitor" data-brand="AUDIO-TECHNICA" data-price="249" data-search="audio technica a500 closed back headphones monitor studio">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Audio-Technica_ATH-A500_(2).jpg?width=900" alt="Audio-Technica ATH-A500 closed-back headphones" loading="lazy">
+                        <span class="product-tag">CLOSED-BACK</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">AUDIO-TECHNICA</p>
+                        <h3>ATH-A500 Art Monitor</h3>
+                        <p class="product-description">Self-adjusting 3D wing support with deep, controlled bass response for studio listening.</p>
+                        <div class="product-specs">
+                            <span>53mm Driver</span>
+                            <span>64 Ohms</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$249</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View ATH-A500 details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="ath-a500">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="apple-airpods" data-category="audio" data-name="AirPods Wireless" data-brand="APPLE" data-price="179" data-search="apple airpods wireless earbuds audio bluetooth">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/AirPods_(2).jpg?width=900" alt="Apple AirPods wireless earbuds" loading="lazy">
+                        <span class="product-tag">WIRELESS</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">APPLE</p>
+                        <h3>AirPods Wireless</h3>
+                        <p class="product-description">Effortless everyday wireless audio with instant pairing and pocketable charging case.</p>
+                        <div class="product-specs">
+                            <span>24h Battery</span>
+                            <span>Bluetooth</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$179</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Apple AirPods details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="apple-airpods">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CAMERAS -->
+                <article class="product-card" data-id="leica-m11" data-category="cameras" data-name="M11 Rangefinder" data-brand="LEICA" data-price="8995" data-search="leica m11 camera rangefinder full frame 60mp photography">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leica_M11_-_by_Henry_S%C3%B6derlund_(52659157434).jpg?width=900" alt="Leica M11 full-frame rangefinder camera" loading="lazy">
+                        <span class="product-tag">ICONIC OPTICS</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">LEICA</p>
+                        <h3>M11 Rangefinder</h3>
+                        <p class="product-description">Triple-resolution 60MP full-frame BSI CMOS sensor in a precision-machined matte black body.</p>
+                        <div class="product-specs">
+                            <span>60 MP Full-Frame</span>
+                            <span>M-Mount</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$8,995</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Leica M11 details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="leica-m11">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="leica-m9" data-category="cameras" data-name="M9 Summilux Kit" data-brand="LEICA" data-price="4850" data-search="leica m9 summilux 50mm camera ccd rangefinder classic">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leica_M9_front_resized.jpg?width=900" alt="Leica M9 with 50mm Summilux lens" loading="lazy">
+                        <span class="product-tag">CCD CLASSIC</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">LEICA</p>
+                        <h3>M9 Summilux Kit</h3>
+                        <p class="product-description">Legendary full-frame CCD color science paired with the fast 50mm f/1.4 Summilux prime lens.</p>
+                        <div class="product-specs">
+                            <span>50mm f/1.4</span>
+                            <span>Brass Top Plate</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$4,850</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Leica M9 Summilux Kit details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="leica-m9">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- TECH & CARRY -->
+                <article class="product-card" data-id="apple-watch-edition" data-category="essentials" data-name="Watch Series Titanium" data-brand="APPLE" data-price="749" data-search="apple watch smartwatch wearable titanium tech fitness">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apple_Watch_%2853423681672%29.jpg?width=900" alt="Apple Watch Series smartwatch" loading="lazy">
+                        <span class="product-tag">SMART TECH</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">APPLE</p>
+                        <h3>Watch Series Titanium</h3>
+                        <p class="product-description">Always-on edge-to-edge OLED display with biometric health sensors and precision crown.</p>
+                        <div class="product-specs">
+                            <span>OLED Retina</span>
+                            <span>GPS + Cellular</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$749</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Apple Watch Series details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="apple-watch-edition">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="agathe-satchel" data-category="essentials" data-name="Atelier Leather Satchel" data-brand="LES CUIRS D'AGATHE" data-price="890" data-search="leather satchel bag handbag french artisan carry luxury">
+                    <div class="product-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leather_handbag_by_Les_cuirs_d%27Agathe_(DSC07738).jpg?width=900" alt="Handcrafted French leather satchel bag" loading="lazy">
+                        <span class="product-tag">HANDCRAFTED</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">LES CUIRS D'AGATHE</p>
+                        <h3>Atelier Leather Satchel</h3>
+                        <p class="product-description">Full-grain vegetable-tanned leather satchel saddle-stitched by hand in Hautmont, France.</p>
+                        <div class="product-specs">
+                            <span>Full-Grain</span>
+                            <span>Solid Brass</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div>
+                                <span class="price-label">PRICE</span>
+                                <strong>$890</strong>
+                            </div>
+                            <div class="card-actions">
+                                <button class="details-button" title="Quick view" aria-label="View Atelier Leather Satchel details">&#8599;</button>
+                                <button class="add-cart-btn" data-id="agathe-satchel">+ Bag</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="noResults" class="no-results" hidden>
+                No products match your search. Try another brand, category, or keyword.
+            </p>
+        </section>
+
+        <section class="about section-padding" id="about">
+            <div class="about-image">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Watch_hands_of_Tissot_chronograph_watch.jpg?width=1200" alt="Close-up craftsmanship of mechanical watch hands" loading="lazy">
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">CRAFTSMANSHIP &amp; LONGEVITY</p>
+                <h2>OWN LESS.<br>OWN <span>BETTER.</span></h2>
+
+                <p>
+                    Every object in the AURELIA catalogue is chosen for enduring materials,
+                    tactile precision, and repairable engineering. From Swiss chronographs
+                    to German optics, each order ships insured with authenticity verification.
+                </p>
+
+                <p class="promo-callout">
+                    Use promo code <strong>AURELIA10</strong> inside your shopping bag for 10% off your order.
+                </p>
+
+                <a href="#collection" class="primary-button">
+                    Browse the Catalogue &#8599;
+                </a>
+            </div>
+        </section>
+
+        <section class="cta section-padding">
+            <p class="eyebrow">AUTOMATED CLOUD DEPLOYMENT</p>
+            <h2>BUILT FOR SPEED. DEPLOYED WITH KUBERNETES.</h2>
+            <a href="#collection" class="primary-button">
+                Start Shopping &#8599;
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="logo">AUR<span>ELIA</span></a>
+        <p>Curated horology, audio, optics, and carry.</p>
+        <p class="copyright">
+            &copy; <span id="year"></span> AURELIA Commerce. Deployed via GitHub Actions &amp; Kubernetes.
+        </p>
+    </footer>
+
+    <!-- PRODUCT QUICK-VIEW DIALOG -->
+    <dialog id="productDialog" class="custom-dialog">
+        <button id="closeDialog" class="close-dialog" aria-label="Close product details">&times;</button>
+        <p class="eyebrow" id="dialogBrand">BRAND</p>
+        <h2 id="dialogTitle">Product Name</h2>
+        <p class="dialog-specs" id="dialogSpecs"></p>
+        <p id="dialogDescription"></p>
+        <div class="dialog-footer">
+            <div>
+                <span class="price-label">PRICE</span>
+                <strong id="dialogPrice">$0</strong>
+            </div>
+            <button id="dialogAddBtn" class="primary-button">Add to Bag &#8599;</button>
+        </div>
+    </dialog>
+
+    <!-- SHOPPING CART SLIDE-OVER DRAWER -->
+    <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+        <div class="cart-header">
+            <div>
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>SHOPPING <span>BAG</span></h2>
+            </div>
+            <button id="closeCartBtn" class="close-dialog" aria-label="Close cart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer" id="cartFooter">
+            <div class="promo-row">
+                <input type="text" id="promoInput" placeholder="Promo code (try AURELIA10)" aria-label="Promo code">
+                <button id="applyPromoBtn" class="filter-btn">Apply</button>
+            </div>
+            <p class="promo-status" id="promoStatus"></p>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0</span>
+            </div>
+            <div class="summary-row" id="discountRow" hidden>
+                <span>Discount (10%)</span>
+                <span id="cartDiscount">-$0</span>
+            </div>
+            <div class="summary-row">
+                <span>Insured Express Shipping</span>
+                <span>Complimentary</span>
+            </div>
+            <div class="summary-row total-row">
+                <strong>Total</strong>
+                <strong id="cartTotal">$0</strong>
+            </div>
+
+            <button id="checkoutBtn" class="primary-button full-width">
+                Proceed to Checkout &#8599;
+            </button>
+        </div>
+    </aside>
+
+    <!-- CHECKOUT CONFIRMATION DIALOG -->
+    <dialog id="checkoutDialog" class="custom-dialog">
+        <button id="closeCheckoutDialog" class="close-dialog" aria-label="Close checkout">&times;</button>
+        <p class="eyebrow">ORDER CONFIRMED</p>
+        <h2>THANK YOU FOR YOUR <span>ORDER.</span></h2>
+        <p id="checkoutMessage"></p>
+        <button id="continueShoppingBtn" class="primary-button">Continue Shopping &#8599;</button>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
